@@ -1,0 +1,45 @@
+// st-inline-share-buttons
+.st-inline-share-buttons {
+    #sharebuttons & {
+        display: flex;
+        flex-wrap: wrap;
+        font-family: @font-family;
+        gap: 24px;
+    }
+}
+
+// st-btn
+.st-btn {
+    #sharebuttons .st-inline-share-buttons > & {
+        transition: all 0.3s ease-in-out;
+        border: solid @border-width-base @neutral-6;
+        flex: 1 0 40%;
+        display: flex !important;
+        align-items: center;
+        height: @height-base;
+        margin-right: 0;
+
+        &:hover,
+        &:active {
+            background: @neutral-3;
+            opacity: 1;
+            top: 0;
+        }
+        > img {
+            top: 0;
+            width: 24px;
+            height: 24px;
+        }
+    }
+}
+
+// st-label
+.st-label {
+    #sharebuttons .st-inline-share-buttons > .st-btn > & {
+        color: @text-color;
+        padding-left: 16px;
+    }
+    #sharebuttons .st-inline-share-buttons > .st-btn.st-remove-label > & {
+        display: inline-block;
+    }
+}

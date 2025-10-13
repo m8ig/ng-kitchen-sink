@@ -1,0 +1,13 @@
+// payment-subtitle-faded
+.payment-subtitle-faded {
+    &:not(.payment-subtitle-error) {
+        color: @normal-color;
+    }
+}
+
+// payment-subtitle-faded-prefix
+.payment-subtitle-faded {
+    .payment-subtitle__prefix ~ & {
+        margin-left: 20px;
+    }
+}
