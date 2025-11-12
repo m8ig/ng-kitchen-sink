@@ -12,6 +12,18 @@
         "paths": {
             "ng-kitchen-sink": [
                 "./projects/ng-kitchen-sink/src/public-api.ts"
+            ],
+            "@shared": [
+                "./projects/ng-kitchen-sink/src/lib/shared/index"
+            ],
+            "@core": [
+                "./projects/ng-kitchen-sink/src/lib/core/index"
+            ],
+            "@env/*": [
+                "./projects/ng-demo/src/environments/*"
+            ],
+            "@_mock": [
+                "./_mock/index"
             ]
         },
         "skipLibCheck": true,

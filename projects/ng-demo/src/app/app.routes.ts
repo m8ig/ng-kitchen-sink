@@ -2,7 +2,7 @@ import { Routes } from '@angular/router';
 
 export const routes: Routes = [
     {
-        path: 'kitchen-sink',
+        path: '',
         loadChildren: () => import('ng-kitchen-sink').then((m) => m.NgKitchenSinkModule),
     },
 ];

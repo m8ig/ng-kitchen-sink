@@ -1,13 +1,6 @@
 import { NgModule } from '@angular/core';
 import { RouterModule, Routes } from '@angular/router';
-import { NgKitchenSinkComponent } from './ng-kitchen-sink.component';
-
-const routes: Routes = [
-    {
-        path: '',
-        component: NgKitchenSinkComponent,
-    },
-];
+import { routes } from './routes/routes';
 
 @NgModule({
     imports: [RouterModule.forChild(routes)],

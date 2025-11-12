@@ -7,11 +7,8 @@ import { NzLayoutModule } from 'ng-zorro-antd/layout';
 import { NzMenuModule } from 'ng-zorro-antd/menu';
 
 import { NgKitchenSinkRoutingModule } from './ng-kitchen-sink-routing.module';
-import { NgKitchenSinkComponent } from './ng-kitchen-sink.component';
 
 @NgModule({
-    declarations: [NgKitchenSinkComponent],
-    exports: [NgKitchenSinkComponent],
     imports: [
         CommonModule,
         NgKitchenSinkRoutingModule,

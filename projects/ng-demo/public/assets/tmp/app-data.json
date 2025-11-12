@@ -1,0 +1,355 @@
+{
+  "app": {
+    "name": "Alain",
+    "description": "Ng-zorro admin panel front-end framework"
+  },
+  "user": {
+    "name": "Admin",
+    "avatar": "./assets/tmp/img/avatar.jpg",
+    "email": "cipchk@qq.com"
+  },
+  "menu": [
+    {
+      "text": "Alain",
+      "group": true,
+      "hideInBreadcrumb": true,
+      "children": [
+        {
+          "text": "General",
+          "icon": "anticon-info",
+          "children": [
+            {
+              "text": "Colors",
+              "link": "/general/colors"
+            },
+            {
+              "text": "Button",
+              "link": "/general/button-demo"
+            },
+            {
+              "text": "FloatButton",
+              "link": "/general/floatbutton-demo"
+            },
+            {
+              "text": "Icon",
+              "link": "/general/icon-demo"
+            },
+            {
+              "text": "Typography",
+              "link": "/general/typography-demo"
+            }
+          ]
+        },
+        {
+          "text": "Layout",
+          "icon": "anticon-bulb",
+          "children": [
+            {
+              "text": "Divider",
+              "link": "/layout/divider-demo"
+            },
+            {
+              "text": "Flex",
+              "link": "/layout/flex-demo"
+            },
+            {
+              "text": "Grid",
+              "link": "/layout/grid-demo"
+            },
+            {
+              "text": "Layout",
+              "link": "/layout/layout-demo"
+            },
+            {
+              "text": "Space",
+              "link": "/layout/space-demo"
+            },
+            {
+              "text": "Splitter",
+              "link": "/layout/splitter-demo"
+            }
+          ]
+        },
+        {
+          "text": "Navigation",
+          "link": "/pro/form",
+          "icon": "anticon-edit",
+          "children": [
+            {
+              "text": "Anchor",
+              "link": "/navigation/anchor-demo"
+            },
+            {
+              "text": "Breadcrumb",
+              "link": "/navigation/breadcrumb-demo"
+            },
+            {
+              "text": "Dropdown",
+              "link": "/navigation/dropdown-demo"
+            },
+            {
+              "text": "Menu",
+              "link": "/navigation/menu-demo"
+            },
+            {
+              "text": "PageHeader",
+              "link": "/navigation/pageheader-demo"
+            },
+            {
+              "text": "Pagination",
+              "link": "/navigation/pagination-demo"
+            },
+            {
+              "text": "Steps",
+              "link": "/navigation/steps-demo"
+            },
+            {
+              "text": "Tabs",
+              "link": "/navigation/tabs-demo"
+            }
+          ]
+        },
+        {
+          "text": "Data Entry",
+          "icon": "anticon-user",
+          "children": [
+            {
+              "text": "AutoComplete",
+              "link": "/data-entry/autocomplete-demo"
+            },
+            {
+              "text": "Cascader",
+              "link": "/data-entry/cascader-demo"
+            },
+            {
+              "text": "Checkbox",
+              "link": "/data-entry/checkbox-demo"
+            },
+            {
+              "text": "ColorPicker",
+              "link": "/data-entry/colorpicker-demo"
+            },
+            {
+              "text": "DatePicker",
+              "link": "/data-entry/datepicker-demo"
+            },
+            {
+              "text": "Input",
+              "link": "/data-entry/input-demo"
+            },
+            {
+              "text": "InputNumber",
+              "link": "/data-entry/inputnumber-demo"
+            },
+            {
+              "text": "InputNumberLegacy",
+              "link": "/data-entry/inputnumberlegacy-demo"
+            },
+            {
+              "text": "Mention",
+              "link": "/data-entry/mention-demo"
+            },
+            {
+              "text": "Radio",
+              "link": "/data-entry/radio-demo"
+            },
+            {
+              "text": "Rate",
+              "link": "/data-entry/rate-demo"
+            },
+            {
+              "text": "Select",
+              "link": "/data-entry/select-demo"
+            },
+            {
+              "text": "Slider",
+              "link": "/data-entry/slider-demo"
+            },
+            {
+              "text": "Switch",
+              "link": "/data-entry/switch-demo"
+            },
+            {
+              "text": "TimePicker",
+              "link": "/data-entry/timepicker-demo"
+            },
+            {
+              "text": "Transfer",
+              "link": "/data-entry/transfer-demo"
+            },
+            {
+              "text": "TreeSelect",
+              "link": "/data-entry/treeselect-demo"
+            },
+            {
+              "text": "Upload",
+              "link": "/data-entry/upload-demo"
+            }
+          ]
+        },
+        {
+          "text": "Data Display",
+          "icon": "anticon-user",
+          "children": [
+            {
+              "text": "Avatar",
+              "link": "/data-display/avatar-demo"
+            },
+            {
+              "text": "Badge",
+              "link": "/data-display/badge-demo"
+            },
+            {
+              "text": "Calendar",
+              "link": "/data-display/calendar-demo"
+            },
+            {
+              "text": "Card",
+              "link": "/data-display/card-demo"
+            },
+            {
+              "text": "Carousel",
+              "link": "/data-display/carousel-demo"
+            },
+            {
+              "text": "Collapse",
+              "link": "/data-display/collapse-demo"
+            },
+            {
+              "text": "Comment",
+              "link": "/data-display/comment-demo"
+            },
+            {
+              "text": "Descriptions",
+              "link": "/data-display/descriptions-demo"
+            },
+            {
+              "text": "Empty",
+              "link": "/data-display/empty-demo"
+            },
+            {
+              "text": "Image",
+              "link": "/data-display/image-demo"
+            },
+            {
+              "text": "List",
+              "link": "/data-display/list-demo"
+            },
+            {
+              "text": "Popover",
+              "link": "/data-display/popover-demo"
+            },
+            {
+              "text": "QRCode",
+              "link": "/data-display/qrcode-demo"
+            },
+            {
+              "text": "Segmented",
+              "link": "/data-display/segmented-demo"
+            },
+            {
+              "text": "Statistic",
+              "link": "/data-display/statistic-demo"
+            },
+            {
+              "text": "Table",
+              "link": "/data-display/table-demo"
+            },
+            {
+              "text": "Tag",
+              "link": "/data-display/tag-demo"
+            },
+            {
+              "text": "Timeline",
+              "link": "/data-display/timeline-demo"
+            },
+            {
+              "text": "Tooltip",
+              "link": "/data-display/tooltip-demo"
+            },
+            {
+              "text": "Tree",
+              "link": "/data-display/tree-demo"
+            },
+            {
+              "text": "TreeView",
+              "link": "/data-display/treeview-demo"
+            }
+          ]
+        },
+        {
+          "text": "Feedback",
+          "icon": "anticon-user",
+          "children": [
+            {
+              "text": "Alert",
+              "link": "/feedback/alert-demo"
+            },
+            {
+              "text": "Drawer",
+              "link": "/feedback/drawer-demo"
+            },
+            {
+              "text": "Message",
+              "link": "/feedback/message-demo"
+            },
+            {
+              "text": "Modal",
+              "link": "/feedback/modal-demo"
+            },
+            {
+              "text": "Notification",
+              "link": "/feedback/notification-demo"
+            },
+            {
+              "text": "Popconfirm",
+              "link": "/feedback/popconfirm-demo"
+            },
+            {
+              "text": "Progress",
+              "link": "/feedback/progress-demo"
+            },
+            {
+              "text": "Result",
+              "link": "/feedback/result-demo"
+            },
+            {
+              "text": "Skeleton",
+              "link": "/feedback/skeleton-demo"
+            },
+            {
+              "text": "Spin",
+              "link": "/feedback/spin-demo"
+            }
+          ]
+        },
+        {
+          "text": "Other",
+          "icon": "anticon-user",
+          "children": [
+            {
+              "text": "Affix",
+              "link": "/other/affix-demo"
+            },
+            {
+              "text": "BackTop",
+              "link": "/other/backtop-demo"
+            },
+            {
+              "text": "WaterMark",
+              "link": "/other/watermark-demo"
+            },
+            {
+              "text": "CheckList",
+              "link": "/other/checklist-demo"
+            },
+            {
+              "text": "HashCode",
+              "link": "/other/hashcode-demo"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
